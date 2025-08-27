@@ -1,6 +1,6 @@
 # Transactions API (Express + Jest + Supertest)
 
-This project implements the CRUD routes required by the assignment and includes tests covering all requirements.
+This project implements the CRUD routes and includes tests covering all requirements.
 
 ## Endpoints
 - `GET /api/transactions` — returns all transactions
